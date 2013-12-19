@@ -105,6 +105,7 @@ http {
 
         ....중략 ....
 
+        # xe rewrite 적용하기
         include xe-rewrite.conf;
     }
 }
