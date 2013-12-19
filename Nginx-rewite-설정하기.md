@@ -111,7 +111,7 @@ http {
 }
 ```
 
-위의 코드에서 봐야할 설정은 `include xe-rewrite.conf`입니다. xe 사이트에 대한 설정이 돼 있는 server 항목에  `include xe-rewrite.conf`이 위치하면 됩니다.
+위의 코드에서 봐야할 설정은 `include xe-rewrite.conf`입니다. xe 사이트에 대해 설정되어 있는 server 항목 안에 `include xe-rewrite.conf;` 코드가 위치하면 됩니다.
 
 
 ####nginx 재시작
