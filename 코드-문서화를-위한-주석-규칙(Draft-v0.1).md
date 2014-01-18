@@ -135,7 +135,7 @@ Doxygen 에서 제공하는 다양한 주석 작성 방식과 command 종류에 
 	```
 
 - command 작성 순서<br>
-	@file, @brief, @param, @return, @see, @todo, @deprecated, @author 순서로 작성
+	@file, @brief,, @author @param, @return, @see, @todo, @deprecated 순서로 작성
 
 
 - 자료형 작성 규칙<br>
@@ -166,27 +166,7 @@ Doxygen 에서 제공하는 다양한 주석 작성 방식과 command 종류에 
 ##작성예시
 #### 상단,하단 주석 예시
 
-- 변경 전
-
-	```php
-
-		<?php
-		/* Copyright (C) NAVER <http://www.navercorp.com> */
-
-		/**
- 		 * Addon module's controller class
- 	 	 * @author NAVER (developers@xpressengine.com)
-		 */
-		class addonController extends addon
-		{
-			....중략....
-		}
-		/* * End of file addon.controller.php */
-		/* Location: ./modules/addon/addon.controller.php */
-	```
-
-
-- 변경 후
+- 주석방식
 
 	```php
 
@@ -208,9 +188,10 @@ Doxygen 에서 제공하는 다양한 주석 작성 방식과 command 종류에 
 - 변경 사항
 
 	1. @file, @brief 추가
-		- @file 에는 현재 파일 이름을 작성합니다.
-		- @brief는 파일에 대한 설명을 작성 합니다.
+		- @file 에는 현재 파일 이름을 작성
+		- @brief는 파일에 대한 설명을 작성
 		- @file, @brief, @author 순서로 작성
+		- @file, @brief, @autor, @see, @todo, @deprecated 사용
 
 	2. 파일 하단 주석 제거
 		- 파일 하단에 작성하던 End of file, Location 주석을 삭제 합니다.
@@ -218,42 +199,9 @@ Doxygen 에서 제공하는 다양한 주석 작성 방식과 command 종류에 
 <br><br>
 
 
-####class, 함수, 변수 주석 예시
+####class 멤버 메소드, 변수 주석 예시
 
-- 변경 전
-
-	```php
-
-		<?php
-		....중략....
-		class documentItem extends Object
-		{
-			/**
-		  	 * Document number
-		  	 * @var int
-			 */
-			var $document_srl = 0;
-
-			....중략....
-
-			/**
-	 		 * Constructor
-	 		 * @param int $document_srl
-	 		 * @param bool $load_extra_vars
-			 * @param array columnList
-	 		 * @return void
-			 */
-			function documentItem($document_srl = 0, $load_extra_vars = true, $columnList = array())
-			{
-				....중략....
-			}
-
-			....중략....
-		}
-	```
-
-
-- 변경 후
+- 주석 방식
 
 	```php
 
@@ -286,11 +234,11 @@ Doxygen 에서 제공하는 다양한 주석 작성 방식과 command 종류에 
 
 - 변경 사항
 
-	1. 변수에 주석은 @param 사용
-		- 작성 방식은 @param 작성 방식
+	1. 멤버 변수에 주석은 @param 사용
+		- @param 작성 방식을 따름
 		- @param, @see, @todo, @deprecated 사용
 
-	2.  함수에서 @brief 사용
+	2.  멤버 메소드에서 @brief 사용
 		- @brief, @param, @return, @see, @todo, @deprecated 사용
 
 
@@ -299,5 +247,4 @@ Doxygen 에서 제공하는 다양한 주석 작성 방식과 command 종류에 
 - 문서화된 결과 중애서 아래 링크는 오류가 발생했으며 해결점을 찾지 못했습니다.
 	- [config/func.inc.php](http://xpressengine.github.io/xe-manual-api/func_8inc_8php.html#a8aaacd0e74786b585aaf170fe505d5f2) 
 	- [config/config.inc.php](http://xpressengine.github.io/xe-manual-api/config_8inc_8php.html#a9202b4c53eeee1f6e3a2b7430e038d9a)
-
 
