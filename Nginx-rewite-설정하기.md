@@ -2,7 +2,7 @@
 
 ###개요
 XE에서는 짧은주소의 사용을 위하여 rewrite rule을 사용하고 있습니다.
-apache에서는 rewrite_mod와 .htaccess 파일을 사용하여 rewrite를 구동시킵니다.
+웹서버로 apache를 사용할 경우, apache의 rewrite_mod와 .htaccess 파일을 사용하여 rewrite를 구동시킵니다.
 하지만 웹서버가 Nginx일 경우에는, rewrite를 위하여 별도의 설정이 필요합니다.
 
 ###설정 방법
@@ -83,7 +83,7 @@ nginx.conf 파일을 편집기로 엽니다.
 
 ```plain
 # pwd
-`NGINX_DIR`/conf
+NGINX_DIR/conf
 # vi nginx.conf
 ```
 
