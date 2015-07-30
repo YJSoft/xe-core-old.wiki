@@ -78,6 +78,7 @@ rewrite ^/([a-zA-Z0-9_]+)/([a-zA-Z0-9_]+)/entry/(.+)$ /index.php?vid=$1&mid=$2&e
 ```
 
 ####nginx.conf 수정하기
+(가상서버 기능을 사용하는 경우에는 가상서버 설정파일을 수정해야 합니다.)
 
 nginx.conf 파일을 편집기로 엽니다.
 
