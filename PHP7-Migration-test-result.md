@@ -1,12 +1,10 @@
+```
 2015-08-26T12:00:23+00:00
-
 Scanning /home/xedemo/xe-core
-
 Including file extensions: php
-
 Processed 143695 lines contained in 605 files.
-
 Processing took 16.376048088074 seconds.
+```
 
 # nuance
 #### /home/xedemo/xe-core/classes/context/Context.class.php
